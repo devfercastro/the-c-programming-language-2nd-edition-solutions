@@ -1,3 +1,50 @@
 {
-  "disable_ai": true
+	"disable_ai": true,
+	"terminal": {
+		"shell": {
+			"program": "/usr/bin/zsh",
+		},
+	},
+
+	"languages": {
+		"C": {
+			"format_on_save": "on",
+			"tab_size": 4,
+			"hard_tabs": false,
+			"preferred_line_length": 100,
+			"soft_wrap": "editor_width",
+			"formatter": {
+				"external": {
+					"command": "clang-format",
+					"arguments": ["-style=file"],
+				},
+			},
+		},
+		"Markdown": {
+			"hard_tabs": true,
+			"show_whitespaces": "all",
+			"tab_size": 8,
+		},
+		"Plain Text": {
+			"hard_tabs": true,
+			"show_whitespaces": "all",
+			"tab_size": 8,
+		},
+	},
+	"lsp": {
+		"clangd": {
+			"binary": {
+				"path": "clangd",
+				"arguments": [
+					"--background-index",
+					"--clang-tidy",
+					"--header-insertion=iwyu",
+					"--completion-style=detailed",
+					"--function-arg-placeholders=1",
+				],
+			},
+		},
+	},
+	"hard_tabs": true,
+	"tab_size": 4,
 }
