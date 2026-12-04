@@ -3,7 +3,8 @@
 
 int main(void) {
   int c, blanks, tabs, newlines;
-  c = blanks = tabs = newlines = 0;
+
+  blanks = tabs = newlines = 0;
 
   while ((c = getchar()) != EOF) {
     if (c == ' ')

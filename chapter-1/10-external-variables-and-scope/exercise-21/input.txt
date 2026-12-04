@@ -1,1 +1,4 @@
-  1tab    2tabs      3tabs
+A   B
+A     B
+        B
+A B

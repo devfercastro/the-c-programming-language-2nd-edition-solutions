@@ -1,0 +1,18 @@
+Original: 'racecar'
+Reversed: 'racecar'
+
+Original: 'civic'
+Reversed: 'civic'
+
+Original: 'Hello, world'
+Reversed: 'dlrow ,olleH'
+
+Original: 'Qsyo'
+Reversed: 'oysQ'
+
+Original: 'Ameeeooo'
+Reversed: 'oooeeemA'
+
+Original: 'neee'
+Reversed: 'eeen'
+

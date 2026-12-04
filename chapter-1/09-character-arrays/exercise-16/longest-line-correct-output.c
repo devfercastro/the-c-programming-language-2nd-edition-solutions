@@ -3,6 +3,7 @@
 // possible of the text.
 
 #include <stdio.h>
+
 #define MAXLINE 10 /* easy to test like this */
 
 int getline_imp(char line[], int maxline);
@@ -19,6 +20,7 @@ int main(void) {
 
   max = 0;
   while ((len = getline_imp(line, MAXLINE)) > 0) {
+    // update longest line
     if (len > max) {
       max = len;
       copy(longest, line);
@@ -30,7 +32,7 @@ int main(void) {
   }
 
   if (max > 0) { /* there was a line */
-    printf("Longest line: '");
+    printf("\nLongest line (%d): '", max);
     print_line_no_nl(longest);
     printf("'\n");
   }
@@ -41,8 +43,9 @@ int main(void) {
 /* getline: read a line into s, return length */
 int getline_imp(char s[], int lim) {
   int c, i;
+  c = '\0', i = 0;
 
-  for (i = 0; i < lim - 1 && (c = getchar()) != EOF && c != '\n'; ++i)
+  for (; i < lim - 1 && (c = getchar()) != EOF && c != '\n'; ++i)
     s[i] = c;
 
   if (c == '\n') {

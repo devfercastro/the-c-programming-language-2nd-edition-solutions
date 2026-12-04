@@ -11,10 +11,12 @@ int main(void) {
   int len;            /* current line length */
   char line[MAXLINE]; /* current input line */
 
-  while ((len = getline_imp(line, MAXLINE)) > 0) {
-    printf("Original: '%s'\n", line);
-    reverse_string(line, len);
-    printf("Reversed: '%s'\n\n", line);
+  while ((len = getline_imp(line, MAXLINE)) >= 0) {
+    if (len) {
+      printf("Original: '%s'\n", line);
+      reverse_string(line, len);
+      printf("Reversed: '%s'\n\n", line);
+    }
   }
 
   return 0;
@@ -23,7 +25,9 @@ int main(void) {
 /* getline: read a line into s, return length */
 int getline_imp(char s[], int lim) {
   int c, i;
+  c = '\0';
 
+  // `lim - 1` reserves a slot for '\0'
   for (i = 0; i < lim - 1 && (c = getchar()) != EOF && c != '\n'; ++i)
     s[i] = c;
 
@@ -34,6 +38,9 @@ int getline_imp(char s[], int lim) {
   // }
 
   s[i] = '\0';
+
+  if (c == EOF && i == 0)
+    return -1;
 
   return i;
 }

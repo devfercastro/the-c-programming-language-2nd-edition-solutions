@@ -1,0 +1,8 @@
+Length of '123\n': 4
+Length of '1234\n': 5
+Length of '12345\n': 6
+Length of '123456\n': 7
+Length of '1234567\n': 8
+Length of '*12345678': 46
+
+Longest line (46): '*12345678'

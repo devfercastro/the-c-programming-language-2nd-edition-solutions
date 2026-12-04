@@ -1,1 +1,4 @@
-\ttab\t2tabs\t\ttabs
+A	B
+A	  B
+		B
+A B

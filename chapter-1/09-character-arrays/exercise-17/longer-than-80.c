@@ -22,10 +22,12 @@ int main(void) {
 /* getline: read a line into s, return length */
 int getline_imp(char s[], int lim) {
   int c, i;
+  c = '\0', i = 0;
 
-  for (i = 0; i < lim - 1 && (c = getchar()) != EOF && c != '\n'; ++i)
+  for (; i < lim - 1 && (c = getchar()) != EOF && c != '\n'; ++i)
     s[i] = c;
 
+  // newline char is counted
   if (c == '\n') {
     s[i] = c;
     ++i;

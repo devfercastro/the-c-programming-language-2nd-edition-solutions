@@ -6,7 +6,7 @@ program.
 AveryLongW
 ordWithout
 Spaces
-tab       
-another   
+tab     
+another 
 one
-t        
+t       
